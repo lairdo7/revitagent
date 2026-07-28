@@ -1,0 +1,29 @@
+# Build output
+bin/
+obj/
+artifacts/
+TestResults/
+*.binlog
+
+# IDE / editor
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Local agent/assistant tooling and per-machine settings
+.claude/
+.cursor/
+.aider*
+
+# Never commit local configuration or secrets
+config.user.json
+bridge.secret
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store

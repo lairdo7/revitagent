@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Description>Named-pipe bridge between the MCP server and the Revit add-in: framing, handshake, client and server. PipeOptions.CurrentUserOnly requires .NET Core+; a net48 variant for Revit 2024 would add a PipeSecurity-based factory here (ADR-001 D3).</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\RevitAgent.Contracts\RevitAgent.Contracts.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,21 @@
+<Project>
+  <PropertyGroup>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <Version>0.1.0</Version>
+    <Product>RevitAgent</Product>
+    <Authors>lairdo7</Authors>
+    <Description>Approval-gated MCP tools for Autodesk Revit MEP/Fabrication.</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <!-- CS1591: missing XML docs are required on public *interfaces*, not every DTO member -->
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+
+    <!-- Target Revit version. Override on the command line for other versions:
+         dotnet build -p:RevitVersion=2025
+         Revit 2025/2026 => net8.0-windows. A future 2024 variant adds a net48 mapping here. -->
+    <RevitVersion Condition="'$(RevitVersion)' == ''">2026</RevitVersion>
+    <RevitApiDir Condition="'$(RevitApiDir)' == ''">C:\Program Files\Autodesk\Revit $(RevitVersion)</RevitApiDir>
+  </PropertyGroup>
+</Project>

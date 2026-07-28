@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <PlatformTarget>x64</PlatformTarget>
+    <RootNamespace>RevitAgent.Addin</RootNamespace>
+    <Description>Revit add-in: bridge pipe server, ExternalEvent command queue, deterministic command handlers, approval dockable pane.</Description>
+    <!-- Revit provides its own copies of framework assemblies; never copy RevitAPI locally. -->
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="RevitAPI">
+      <HintPath>$(RevitApiDir)\RevitAPI.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="RevitAPIUI">
+      <HintPath>$(RevitApiDir)\RevitAPIUI.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Resources\**\*.png" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\RevitAgent.Contracts\RevitAgent.Contracts.csproj" />
+    <ProjectReference Include="..\RevitAgent.Core\RevitAgent.Core.csproj" />
+    <ProjectReference Include="..\RevitAgent.Ipc\RevitAgent.Ipc.csproj" />
+  </ItemGroup>
+</Project>

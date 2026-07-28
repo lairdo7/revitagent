@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>RevitAgent.McpServer</RootNamespace>
+    <Description>Local MCP server exposing deterministic Revit tools. Holds no Revit references; forwards validated requests over the authenticated bridge pipe.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="ModelContextProtocol" Version="1.4.1" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.1" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\RevitAgent.Contracts\RevitAgent.Contracts.csproj" />
+    <ProjectReference Include="..\RevitAgent.Core\RevitAgent.Core.csproj" />
+    <ProjectReference Include="..\RevitAgent.Ipc\RevitAgent.Ipc.csproj" />
+  </ItemGroup>
+</Project>

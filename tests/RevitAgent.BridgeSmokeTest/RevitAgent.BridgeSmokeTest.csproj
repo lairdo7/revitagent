@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <Description>Integration harness: drives the live Revit add-in over the bridge pipe without Claude or the MCP server. Run inside a Revit session with a sample model open.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\RevitAgent.Contracts\RevitAgent.Contracts.csproj" />
+    <ProjectReference Include="..\..\src\RevitAgent.Ipc\RevitAgent.Ipc.csproj" />
+  </ItemGroup>
+</Project>

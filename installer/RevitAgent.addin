@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>Revit Agent</Name>
+    <Assembly>ADDIN_DIR\RevitAgent.Addin.dll</Assembly>
+    <AddInId>3E1FBBE9-9D5B-4A5C-9C8E-2F4A46C0A3D7</AddInId>
+    <FullClassName>RevitAgent.Addin.App</FullClassName>
+    <VendorId>INTERNAL</VendorId>
+    <VendorDescription>Internal BIM/VDC Engineering — RevitAgent MCP bridge</VendorDescription>
+  </AddIn>
+</RevitAddIns>
